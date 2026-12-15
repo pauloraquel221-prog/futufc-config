@@ -27,6 +27,12 @@
       "titulo": "MMA TV.com (1080p)",
       "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-37418-1797301885603.jpg",
       "destaque": false
+    },
+    {
+      "id": "futufctv_esp_4903",
+      "titulo": "Bellator MMA",
+      "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-esp-4903-1797302027073.jpg",
+      "destaque": false
     }
   ]
 }
