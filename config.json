@@ -2,5 +2,13 @@
   "addons": [
     "https://nuviosports.xyz/manifest.json",
     "https://pauloraquel221-prog.github.io/futufc-tv-addon/manifest.json"
+  ],
+  "capas": [
+    {
+      "id": "futufctv_esp_3297",
+      "titulo": "UFC 24H LUTAS  24 HORAS",
+      "foto": null,
+      "destaque": true
+    }
   ]
 }
