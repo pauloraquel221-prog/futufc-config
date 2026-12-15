@@ -33,6 +33,12 @@
       "titulo": "Bellator MMA",
       "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-esp-4903-1797302027073.jpg",
       "destaque": false
+    },
+    {
+      "id": "futufctv_all_37427",
+      "titulo": "PFL MMA (720p)",
+      "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-37427-1797302633046.jpg",
+      "destaque": false
     }
   ]
 }
