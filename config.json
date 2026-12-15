@@ -9,6 +9,12 @@
       "titulo": "Combate 4K",
       "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-esp-3114-1797296581228.jpg",
       "destaque": false
+    },
+    {
+      "id": "iracema_esportes_32_ufc_24h",
+      "titulo": "UFC 24H",
+      "foto": null,
+      "destaque": true
     }
   ]
 }
