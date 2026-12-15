@@ -39,6 +39,12 @@
       "titulo": "PFL MMA (720p)",
       "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-37427-1797302633046.jpg",
       "destaque": false
+    },
+    {
+      "id": "futufctv_all_42797",
+      "titulo": "Glory Kickboxing Poland (720p)",
+      "foto": null,
+      "destaque": false
     }
   ]
 }
