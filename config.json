@@ -15,6 +15,12 @@
       "titulo": "UFC 24H",
       "foto": null,
       "destaque": true
+    },
+    {
+      "id": "meu_futebol_clbtw_237",
+      "titulo": "237 • Premiere Clubes FHD",
+      "foto": null,
+      "destaque": false
     }
   ]
 }
