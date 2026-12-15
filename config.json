@@ -9,6 +9,12 @@
       "titulo": "UFC 24H LUTAS  24 HORAS",
       "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-esp-3297-1797296504517.jpg",
       "destaque": true
+    },
+    {
+      "id": "futufctv_esp_3114",
+      "titulo": "Combate 4K",
+      "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-esp-3114-1797296581228.jpg",
+      "destaque": false
     }
   ]
 }
