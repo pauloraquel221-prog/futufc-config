@@ -57,6 +57,12 @@
       "titulo": "SportyNet 1 4K",
       "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-23871-1797519437266.jpg",
       "destaque": false
+    },
+    {
+      "id": "futufctv_all_3746",
+      "titulo": "Xsports [FHD]",
+      "foto": null,
+      "destaque": false
     }
   ]
 }
