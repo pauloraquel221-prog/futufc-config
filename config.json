@@ -69,6 +69,12 @@
       "titulo": "ESPN 4K (Brasil)",
       "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-194-1797519880535.jpg",
       "destaque": false
+    },
+    {
+      "id": "iracema_esportes_196_band_sports_fhd_h265",
+      "titulo": "BAND SPORTS [FHD][H265]",
+      "foto": null,
+      "destaque": false
     }
   ]
 }
