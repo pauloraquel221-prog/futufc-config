@@ -63,6 +63,12 @@
       "titulo": "Xsports [FHD]",
       "foto": null,
       "destaque": false
+    },
+    {
+      "id": "futufctv_all_194",
+      "titulo": "ESPN 4K (Brasil)",
+      "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-194-1797519880535.jpg",
+      "destaque": false
     }
   ]
 }
