@@ -105,6 +105,12 @@
       "titulo": "CANAL GOAT (JOGO 1)",
       "foto": null,
       "destaque": false
+    },
+    {
+      "id": "futufctv_all_37489",
+      "titulo": "UFC 24 horas",
+      "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-37489-1797907795985.jpg",
+      "destaque": false
     }
   ]
 }
