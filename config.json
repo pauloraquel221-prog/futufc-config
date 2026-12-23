@@ -77,12 +77,6 @@
       "destaque": false
     },
     {
-      "id": "iracema_esportes_537_sportv_4k_60fps",
-      "titulo": "SporTV [4K] [Brasil]",
-      "foto": null,
-      "destaque": false
-    },
-    {
       "id": "futufctv_all_2761",
       "titulo": "GE TV [FHD]",
       "foto": null,
@@ -115,6 +109,12 @@
     {
       "id": "live_premiere_clubes_4k",
       "titulo": "PREMIERE CLUBES 4K",
+      "foto": null,
+      "destaque": false
+    },
+    {
+      "id": "iracema_esportes_537_sportv_4k_60fps",
+      "titulo": "SporTV [4K] [Brasil]",
       "foto": null,
       "destaque": false
     }
