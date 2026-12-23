@@ -111,6 +111,12 @@
       "titulo": "UFC 24 horas",
       "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-37489-1797907795985.jpg",
       "destaque": false
+    },
+    {
+      "id": "live_premiere_clubes_4k",
+      "titulo": "PREMIERE CLUBES 4K",
+      "foto": null,
+      "destaque": false
     }
   ]
 }
