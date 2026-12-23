@@ -117,6 +117,12 @@
       "titulo": "SporTV [4K] [Brasil]",
       "foto": null,
       "destaque": false
+    },
+    {
+      "id": "futufctv_all_12041",
+      "titulo": "ESPN 1 [FHD][H265]",
+      "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-12041-1798052422303.jpg",
+      "destaque": false
     }
   ]
 }
