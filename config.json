@@ -111,6 +111,12 @@
       "titulo": "Canal GOAT 02",
       "foto": null,
       "destaque": false
+    },
+    {
+      "id": "iracema_esportes_363_espn_premium",
+      "titulo": "ESPN Premium",
+      "foto": null,
+      "destaque": false
     }
   ]
 }
