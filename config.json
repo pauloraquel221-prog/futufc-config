@@ -111,6 +111,12 @@
       "titulo": "ESPN Premium",
       "foto": null,
       "destaque": false
+    },
+    {
+      "id": "futufctv_all_12645",
+      "titulo": "Premiere Clubes [4K]",
+      "foto": "https://pauloraquel221-prog.github.io/futufc-config/capas/futufctv-all-12645-1798473941522.jpg",
+      "destaque": false
     }
   ]
 }
